@@ -1,0 +1,32 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Đắc Nhân Tâm",
+      "author": "Dale Carnegie",
+      "year": 1940,
+      "category": "Tâm lý"
+    },
+    {
+      "id": 2,
+      "title": "Tiểu Đội Xe Không Kính",
+      "author": "Phạm Tiến Duật",
+      "year": 1969,
+      "category": "Văn học"
+    },
+    {
+      "id": 3,
+      "title": "Rừng Na uy",
+      "author": "Haruki Murakami",
+      "year": 1987,
+      "category": "Tiểu thuyết"
+    },
+    {
+      "id": 4,
+      "title": "ds",
+      "author": "sấ",
+      "year": 2025,
+      "category": "sâs"
+    }
+  ]
+}
